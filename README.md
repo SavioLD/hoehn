@@ -262,6 +262,12 @@ dem Bildschirm **exakt identisch** – auch bei 320 px Displaybreite.
 
 ## 9. Creatives und Social-Assets
 
+Es gibt **zwei Creative-Sätze** zum Gegentesten:
+
+* `creatives/` – der ruhige Satz, reines Logo-CI (Navy/Grau).
+* `creatives-impact/` – die auffällige Variante mit Signalgelb-Akzent und
+  Plakat-Layouts. Details in `creatives-impact/README.md`.
+
 Im Ordner `creatives/` liegen 45 Meta-Ad-Creatives – ein vollständiger Satz je
 Stelle (`serienfertigung/`, `einzelteilfertigung/`, `beide-stellen/`), je 3
 Konzepte in 5 Platzierungsformaten (4:5, 1:1, 9:16, 1,91:1 und 3:4) – sowie
