@@ -13,9 +13,9 @@ dieselben wie auf der Karriereseite.
 
 | Ordner | Stelle | Anzeigen-Link |
 |---|---|---|
-| `serienfertigung/` | CNC-Einrichter (m/w/d) Serienfertigung · Star-Langdreher | `…/fluro/?stelle=star` |
-| `einzelteilfertigung/` | CNC-Einrichter (m/w/d) Einzelteilfertigung · Traub | `…/fluro/?stelle=traub` |
-| `beide-stellen/` | beide Stellen gemeinsam | `…/fluro/` (ohne Parameter) |
+| `serienfertigung/` | CNC-Einrichter (m/w/d) Serienfertigung · Star-Langdreher | `…/hoehn/?stelle=star` |
+| `einzelteilfertigung/` | CNC-Einrichter (m/w/d) Einzelteilfertigung · Traub | `…/hoehn/?stelle=traub` |
+| `beide-stellen/` | beide Stellen gemeinsam | `…/hoehn/` (ohne Parameter) |
 
 Je Ordner 15 Creatives: 3 Konzepte × 5 Platzierungsformate.
 **45 Creatives gesamt.**

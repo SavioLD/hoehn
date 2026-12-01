@@ -8,9 +8,9 @@ Nach außen führt die Marke **HÖHN Präzisionsteile** (geliefertes Logo), als
 Firmenname steht überall **Martin Höhn GmbH**.
 
 Die Seite nennt und verlinkt **FLURO nirgends** – weder im Text, noch im
-Footer, noch in den strukturierten Daten. Einziger verbleibender Treffer ist
-die Adresse der Seite selbst (`saviold.github.io/fluro/`), die aus dem
-Repository-Namen stammt; siehe „Offene Punkte".
+Footer, noch in den strukturierten Daten. Seit der Umbenennung des Repositories
+auf `hoehn` steht das Wort auch nicht mehr in der Adresse: Die Seite liegt
+unter `https://saviold.github.io/hoehn/`.
 
 Die Seite ist eine einzige Datei: **`index.html`** (HTML, CSS und JS inline,
 keine Build-Tools, keine Abhängigkeiten außer Google Fonts).
@@ -22,7 +22,7 @@ keine Build-Tools, keine Abhängigkeiten außer Google Fonts).
 Repository → **Settings → Pages** → *Source: Deploy from a branch* →
 Branch `main`, Ordner `/ (root)` → **Save**.
 
-Die Seite liegt dann unter `https://saviold.github.io/fluro/`.
+Die Seite liegt dann unter `https://saviold.github.io/hoehn/`.
 
 ---
 
@@ -33,7 +33,7 @@ Die Seite liegt dann unter `https://saviold.github.io/fluro/`.
 | CNC-Einrichter (m/w/d) **Serienfertigung** – Star-Langdreher, Fanuc | `?stelle=serienfertigung` (auch: `star`, `serie`, `langdreher`) |
 | CNC-Einrichter (m/w/d) **Einzelteilfertigung** – Traub TNA400, TX8i | `?stelle=einzelteilfertigung` (auch: `traub`, `einzelteil`) |
 
-Beispiel: `https://saviold.github.io/fluro/?stelle=star`
+Beispiel: `https://saviold.github.io/hoehn/?stelle=star`
 
 Mit Deeplink entfällt der Auswahlschritt komplett – der Bewerber startet
 direkt bei Frage 1 (6 statt 7 Schritte) und der Hero ist auf die Stelle
@@ -143,7 +143,7 @@ Request aus.
   "datum":                "02.10.2026",
   "datenschutz":          "Ja (Einwilligung mit Absenden, Art. 6 Abs. 1 lit. a DSGVO)",
   "quelle":               "Karriere-Landingpage HÖHN",
-  "seite":                "https://saviold.github.io/fluro/"
+  "seite":                "https://saviold.github.io/hoehn/"
 }
 ```
 
@@ -243,10 +243,12 @@ dem Bildschirm **exakt identisch** – auch bei 320 px Displaybreite.
   von FLURO nennt die Seite nur noch die **Martin Höhn GmbH** – unter anderem
   im Einwilligungstext als Verantwortliche für die Datenverarbeitung. Bitte
   kurz bestätigen, dass das die richtige Gesellschaft ist.
-* **Repository-Name**: Das Repo heißt `fluro`, deshalb enthält die öffentliche
-  Adresse `saviold.github.io/fluro/` weiterhin das Wort. Ein Umbenennen des
-  Repos ändert die Live-URL und damit alle Anzeigen-Links – auf Zuruf
-  jederzeit machbar.
+* **Live-URL prüfen**: Das Repository wurde zu `hoehn` umbenannt, die Seite
+  liegt damit unter `https://saviold.github.io/hoehn/`. Canonical, og-Tags und
+  alle Deeplinks in dieser Doku zeigen darauf. Bitte einmal aufrufen und
+  bestätigen, dass GitHub Pages dort ausliefert – und die Anzeigen-Links im
+  Ads Manager entsprechend umstellen, die alte `/fluro/`-Adresse läuft nicht
+  dauerhaft weiter.
 * **Kontaktdaten**: Es wurden bewusst keine Telefonnummer und keine
   E-Mail-Adresse erfunden. Sobald eine Recruiting-Adresse vorliegt, kann sie
   im Footer und unter dem Formular ergänzt werden.
