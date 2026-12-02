@@ -821,7 +821,35 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
     }
   ];
 
-  function jobByKey(k){ for (var i=0;i<JOBS.length;i++){ if (JOBS[i].key===k) return JOBS[i]; } return null; }
+  /* =====================================================================
+     DRITTE WAHLMÖGLICHKEIT: "beide Stellen"
+     Die Anzeigen laufen allgemein auf "CNC-Einrichter"; die Entscheidung
+     fällt erst hier im Formular. Wer sich nicht festlegen will, wählt
+     diesen Eintrag.
+
+     Qualifiziert ist er dann, wenn er die Kriterien MINDESTENS EINER der
+     beiden Stellen erfüllt – er passt ja auf eine davon. Die fünf Jahre
+     Berufserfahrung, die nur die Einzelteilfertigung verlangt, sind damit
+     für ihn kein K.-o.-Kriterium.
+
+     Routing: Die Bewerbung geht in die Kachel der Serienfertigung, im Feld
+     "stelle" steht aber eindeutig "Beide Stellen". Wer sie zuerst sieht,
+     kann intern weiterreichen. Soll sie stattdessen in die Kachel der
+     Einzelteilfertigung oder in eine eigene dritte Kachel laufen, genügt
+     es, hier die webhook-Zeile zu tauschen.
+     ===================================================================== */
+  var BEIDES = {
+    key:"beides",
+    title:"Beide Stellen – Serien- und Einzelteilfertigung",
+    teaser:"Ich bin offen – entscheidet gerne ihr",
+    hook:"Serien- oder Einzelteilfertigung – du musst dich jetzt noch nicht festlegen.",
+    aliase:["beides","beide","egal","offen"],
+    webhook: JOBS[0].webhook
+  };
+
+  function jobByKey(k){
+    if (k === BEIDES.key) return BEIDES;
+    for (var i=0;i<JOBS.length;i++){ if (JOBS[i].key===k) return JOBS[i]; } return null; }
   function esc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 
   /* ---------------------------------------------------------------------
@@ -929,7 +957,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
   (function(){
     var grid = document.querySelector('.choice-grid[data-field="stelle"]');
     var keys = "ABCD";
-    grid.innerHTML = JOBS.map(function(j,i){
+    grid.innerHTML = JOBS.concat([BEIDES]).map(function(j,i){
       return '<label class="choice"><input type="radio" name="stelle" value="'+esc(j.title)+'" data-key="'+j.key+'" data-ok="1" />'
         + '<span class="key">'+keys.charAt(i)+'</span>'
         + '<span>'+esc(j.title)+'<small>'+esc(j.teaser)+'</small></span></label>';
@@ -975,7 +1003,13 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
     var ok = c.getAttribute("data-ok"); if (!ok) return false;
     if (ok === "1") return true;
     var key = currentJobKey(); if (!key) return false;
-    return (","+ok.replace(/\s+/g,"")+",").indexOf(","+key+",") !== -1;
+    var liste = ","+ok.replace(/\s+/g,"")+",";
+    /* "beides": reicht es für eine der beiden Stellen, ist das Kriterium erfüllt. */
+    if (key === BEIDES.key){
+      for (var i=0;i<JOBS.length;i++){ if (liste.indexOf(","+JOBS[i].key+",") !== -1) return true; }
+      return false;
+    }
+    return liste.indexOf(","+key+",") !== -1;
   }
   function questionAt(n){ var el=stepEl(n), grid=el.querySelector(".choice-grid"); if(!grid) return null;
     var f=grid.getAttribute("data-field");
@@ -1087,7 +1121,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
     var raw = new URLSearchParams(location.search).get("stelle");
     if (!raw) return;
     var needle = raw.toLowerCase().trim(), hit = null;
-    JOBS.forEach(function(j){ if (!hit && (j.key===needle || j.aliase.indexOf(needle)!==-1)) hit = j; });
+    JOBS.concat([BEIDES]).forEach(function(j){ if (!hit && (j.key===needle || j.aliase.indexOf(needle)!==-1)) hit = j; });
     if (!hit) return;
     document.getElementById("heroTitle").textContent = hit.title;
     document.getElementById("heroSub").textContent   = hit.hook + " Bewirb dich in unter 60 Sekunden – ganz ohne Anschreiben und Lebenslauf.";

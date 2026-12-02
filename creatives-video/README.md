@@ -1,11 +1,22 @@
 # Bewegtbild-Creatives
 
-45 Videos: 3 Konzepte × 5 Formate × 3 Stellen. H.264, 30 fps, 4 Sekunden,
-`yuv420p`, `faststart` – direkt bei Meta hochladbar. Zusammen 26 MB.
+15 Videos: 3 Konzepte × 5 Formate. H.264, 30 fps, 4 Sekunden, `yuv420p`,
+`faststart` – direkt bei Meta hochladbar.
+
+## Allgemein gehalten
+
+Die Creatives sprechen **nur von „CNC-Einrichter (m/w/d)"** und nennen keine
+Fertigungsart. Die Entscheidung zwischen Serienfertigung, Einzelteilfertigung
+oder beidem fällt erst auf der Karriereseite im ersten Formularschritt.
+
+Das heißt für die Kampagne: **Die Anzeigen verlinken ohne Parameter** auf
+`https://saviold.github.io/hoehn/` – nicht auf `?stelle=star` oder
+`?stelle=traub`, sonst entfällt die Auswahl.
+
+Der Maschinenpark wird trotzdem genannt (Star-Langdreher, Traub TNA400) –
+das ist eine Tatsache über den Betrieb, keine Festlegung auf eine Stelle.
 
 ## Timing
-
-Die Botschaft steht **früh**, nicht erst am Ende:
 
 | Sekunde | |
 |---|---|
@@ -16,36 +27,19 @@ Die Botschaft steht **früh**, nicht erst am Ende:
 | 1,5 | Button |
 | 1,5–4,0 | Standzeit zum Lesen |
 
-Dazu eine einzige ruhige Kamerafahrt: Start als Großaufnahme, Auszug auf die
-Szene, nach 1,6 Sekunden steht das Bild. Kein Schnitt, keine Effekte.
+Eine einzige ruhige Kamerafahrt: Start als Großaufnahme, Auszug auf die Szene,
+nach 1,6 Sekunden steht das Bild. Kein Schnitt, keine Effekte, kein Ton –
+Meta spielt im Feed ohnehin stumm an, und die Botschaft steht im Bild.
 
-Meta loopt kurze Videos automatisch – vier Sekunden sind deshalb bewusst
-knapp gehalten.
+## Konzepte
 
-## Aufbau
-
-```
-serienfertigung/      bewegt-<konzept>-<format>.mp4
-einzelteilfertigung/
-beide-stellen/
-```
-
-| Konzept | Botschaft |
+| Datei | Botschaft |
 |---|---|
-| `01-ueberstunden` | „Überstunden? Ausbezahlt. Jeden Monat." |
-| `02-samstag` | „Samstag ist freiwillig." – 30 % Zuschlag, keine Nachtschicht |
-| `03-gruende` | „13. Gehalt. 0 Nachtschichten. Samstag freiwillig." |
+| `bewegt-01-ueberstunden-*` | „Überstunden? Ausbezahlt. Jeden Monat." |
+| `bewegt-02-samstag-*` | „Samstag ist freiwillig." – 30 % Zuschlag, keine Nachtschicht |
+| `bewegt-03-gruende-*` | „13. Gehalt. 0 Nachtschichten. Samstag freiwillig." |
 
-Formate: `-4x5` (Feed), `-1x1`, `-9x16` (Stories/Reels), `-191x1` (quer),
-`-3x4`. Zuordnung wie bei den Standbildern – siehe `../creatives/README.md`.
+Formate: `-4x5` (Feed), `-1x1`, `-9x16` (Stories/Reels), `-191x1` (quer), `-3x4`.
+Im 9:16 bleiben oben 250 px und unten 336 px für die Meta-Oberfläche frei.
 
-Im 9:16 bleiben oben 250 px und unten 336 px frei für die Meta-Oberfläche.
-Geprüft wurde bei jedem Video das Endbild: nichts läuft aus der Fläche, kein
-Text über seine Box hinaus.
-
-## Ton
-
-Die Videos sind stumm. Meta spielt im Feed ohnehin ohne Ton an, und die
-Botschaft steht vollständig im Bild. Wenn Ton gewünscht ist, braucht es
-Originalaufnahmen aus der Fertigung – Maschinengeräusch wirkt, Stock-Musik
-eher nicht.
+Je Platzierung die passende Datei hochladen, sonst schneidet Meta selbst zu.
