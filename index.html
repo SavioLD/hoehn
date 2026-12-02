@@ -185,6 +185,31 @@ section[id],.form-card{scroll-margin-top:80px}
 .job__foot{margin-top:auto;display:flex;flex-direction:column;gap:10px}
 .job__foot .btn{width:100%}
 
+/* ---------- Umschalter Fertigungsart ---------- */
+.job--solo{max-width:780px;margin:0 auto}
+.job__intro{font-size:15px;color:var(--ink-soft);font-weight:500;margin:0 0 20px;max-width:560px}
+.varianten{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--panel-2);
+  padding:6px;border-radius:13px;margin-bottom:26px}
+.variante{appearance:none;border:none;cursor:pointer;display:flex;align-items:center;gap:11px;
+  text-align:left;font-family:var(--f-display);font-weight:800;font-size:15.5px;line-height:1.2;
+  padding:13px 14px;border-radius:9px;background:transparent;color:var(--ink-soft);
+  transition:background .15s ease,color .15s ease}
+.variante small{display:block;font-weight:600;font-size:12px;color:var(--ink-mute);margin-top:3px}
+.variante:hover{color:var(--brand-700)}
+.variante.is-active{background:#fff;color:var(--brand-900);box-shadow:0 2px 10px rgba(20,24,29,.13)}
+.variante.is-active small{color:var(--brand-700)}
+.variante:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* Auswahlpunkt – macht auch untereinander sofort klar, dass man hier eines von beiden waehlt. */
+.variante i{flex:0 0 18px;width:18px;height:18px;border-radius:50%;background:#fff;
+  border:2px solid var(--line-strong);position:relative;transition:border-color .15s ease}
+.variante.is-active i{border-color:var(--brand)}
+.variante.is-active i::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--brand)}
+/* Feste Mindesthoehe aus der hoeheren Variante – beim Umschalten springt nichts. */
+.job__wechsel{position:relative;display:flow-root}
+.job__var{display:none}
+.job__var.is-active{display:flow-root;animation:fadeUp .25s ease}
+@media(max-width:480px){.varianten{grid-template-columns:1fr}}
+
 /* ---------- benefits ---------- */
 .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
 @media(max-width:920px){.benefit-grid{grid-template-columns:repeat(2,1fr)}}
@@ -393,7 +418,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
         </div>
         <span class="hero__eyebrow"><span class="dot"></span>Rosenfeld &middot; Wir stellen ein</span>
         <h1 id="heroTitle">Dein neuer Job als CNC-Einrichter bei HÖHN</h1>
-        <p class="hero__sub" id="heroSub">Zwei Stellen an Star-Langdrehern und Traub-Drehmaschinen – mit 13.&nbsp;Gehalt, 30 Tagen Urlaub und unbefristetem Vertrag. Bewirb dich in unter 60&nbsp;Sekunden – ganz ohne Anschreiben und Lebenslauf.</p>
+        <p class="hero__sub" id="heroSub">Star-Langdreher und Traub-Drehmaschinen, 13.&nbsp;Gehalt, 30 Tage Urlaub und ein unbefristeter Vertrag. Bewirb dich in unter 60&nbsp;Sekunden – ganz ohne Anschreiben und Lebenslauf.</p>
         <div class="hero__cta">
           <a class="btn btn--primary" href="#bewerbung">Jetzt bewerben
             <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -426,8 +451,8 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
 <section class="jobs" id="stellen">
   <div class="shell">
     <span class="kicker">Offene Stellen</span>
-    <h2 class="sec-title">Zwei Stellen. Ein Maschinenpark.<br />Welche passt zu dir?</h2>
-    <p class="sec-lead">Beide Stellen in Vollzeit mit 40&nbsp;Stunden pro Woche, im Zwei-Schicht-Betrieb und unbefristet – an unserem Standort in Rosenfeld.</p>
+    <h2 class="sec-title">CNC-Einrichter (m/w/d).<br />Zwei Fertigungsarten.</h2>
+    <p class="sec-lead">Vollzeit mit 40&nbsp;Stunden pro Woche, Zwei-Schicht, unbefristet – am Standort Rosenfeld. Such dir unten aus, welche Fertigungsart dich interessiert.</p>
 
     <!-- wird aus der JOBS-Config am Seitenende erzeugt -->
     <div class="job-grid" id="jobGrid"></div>
@@ -759,7 +784,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
       title:"CNC-Einrichter (m/w/d) Serienfertigung",
       /* Lead-Table-Kachel "CNC-Einrichter Serienfertigung" (tableID 6abf9ae8…) */
       webhook:"https://recruiting.laendle-digital.com/api/eingang/leadtable/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0YWJsZUlEIjoiNmFiZjlhZThkZWVmMGVmOTdmMWMxMzk0IiwiY3VzdG9tZXJJRCI6IjZhYmY5YWM0Y2NmNzllZDU1MmM0OWQyNyIsImFnZW5jeUlEIjoiNjliZDc3NzVlNGQxN2IzOGVkNjUzZDE2IiwiaWF0IjoxNzkwOTQxOTI4fQ.zGvG79T-PdKSXdwOtMafB9v_B-PD0gg4QrMSgHz4cn8",
-      kurz:"Serienfertigung", icon:ICONS.serie,
+      kurz:"Serienfertigung", tabHinweis:"Star-Langdreher · Fanuc", icon:ICONS.serie,
       teaser:"Star-Langdreher · Fanuc-Steuerung · Serienproduktion",
       hook:"Star-Langdreher mit Fanuc-Steuerung programmieren, rüsten und kontinuierlich optimieren – in der Serienfertigung.",
       aliase:["serienfertigung","serie","star","langdreher","cnc-einrichter-serie"],
@@ -791,7 +816,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
       title:"CNC-Einrichter (m/w/d) Einzelteilfertigung",
       /* Lead-Table-Kachel "CNC-Einrichter Einzelteilfertigung" (tableID 6abfbb94…) */
       webhook:"https://recruiting.laendle-digital.com/api/eingang/leadtable/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0YWJsZUlEIjoiNmFiZmJiOTRkYjRiZmVjYjIwOTNiZTEwIiwiY3VzdG9tZXJJRCI6IjZhYmY5YWM0Y2NmNzllZDU1MmM0OWQyNyIsImFnZW5jeUlEIjoiNjliZDc3NzVlNGQxN2IzOGVkNjUzZDE2IiwiaWF0IjoxNzkwOTUwMjkyfQ.zcISqlB_C3LLozC5sZor3himpxot5GiX0dKakWn0PTA",
-      kurz:"Einzelteilfertigung", icon:ICONS.einzelteil,
+      kurz:"Einzelteilfertigung", tabHinweis:"Traub TNA400 · TX8i", icon:ICONS.einzelteil,
       teaser:"Traub TNA400 · Steuerung TX8i · Losgrößen 5–100",
       hook:"CNC-Drehmaschinen von Traub programmieren und rüsten – komplexe Bauteile in Losgrößen von 5 bis 100 Stück.",
       aliase:["einzelteilfertigung","einzelteil","traub","einzelfertigung","cnc-einrichter-einzelteil"],
@@ -912,24 +937,83 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
     })(0);
   })();
 
-  /* ---------- Stellenkarten rendern ---------- */
+  /* ---------------------------------------------------------------------
+     STELLENKARTE
+     Eine Karte "CNC-Einrichter (m/w/d)". Die Unterscheidung zwischen
+     Serien- und Einzelteilfertigung passiert erst im Umschalter darin:
+     Aufgaben, Voraussetzungen und Maschinen werden getauscht, der Rest
+     (Rahmenbedingungen) gilt fuer beide und bleibt stehen.
+     --------------------------------------------------------------------- */
+  function zeigeVariante(key){
+    /* "beides" hat keinen eigenen Tab – dann bleibt die Karte, wie sie ist,
+       statt beide Tabs unmarkiert zu lassen. */
+    if (!document.querySelector('.variante[data-var="'+key+'"]')) return false;
+    document.querySelectorAll(".variante").forEach(function(b){
+      var an = b.getAttribute("data-var") === key;
+      b.classList.toggle("is-active", an);
+      b.setAttribute("aria-selected", an ? "true" : "false");
+    });
+    document.querySelectorAll(".job__var").forEach(function(v){
+      v.classList.toggle("is-active", v.getAttribute("data-var") === key);
+    });
+    var btn = document.getElementById("jobApply");
+    if (btn) btn.setAttribute("data-apply", key);
+    return true;
+  }
+
   (function(){
     var grid = document.getElementById("jobGrid");
-    var splitClass = JOBS.length === 1 ? " job__split" : "";
-    grid.setAttribute("data-count", JOBS.length);
-    grid.innerHTML = JOBS.map(function(j){
-      return '<article class="job reveal" data-job="'+j.key+'">'
-        + '<div class="job__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+j.icon+'</svg></div>'
-        + '<h3>'+esc(j.title)+'</h3>'
-        + '<div class="job__meta">'+j.tags.map(function(t){ return '<span class="tag">'+esc(t)+'</span>'; }).join("")+'</div>'
-        + '<h4>Deine Aufgaben</h4><ul class="'+splitClass.trim()+'">'+j.aufgaben.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>'
-        + '<h4>Das setzen wir voraus</h4><ul class="job__must">'+j.must.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>'
-        + '<h4>Das bringst du mit</h4><ul>'+j.profil.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>'
-        + '<h4>Maschinen &amp; Anlagen</h4><ul>'+j.maschinen.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>'
-        + '<h4>Das bieten wir dir</h4><ul>'+RAHMEN.map(function(x){ return '<li>'+esc(x)+'</li>'; }).join("")+'</ul>'
-        + '<div class="job__foot"><button class="btn btn--primary" data-apply="'+j.key+'">Jetzt bewerben</button></div>'
-        + '</article>';
+    grid.setAttribute("data-count", "1");
+    function li(x){ return '<li>'+esc(x)+'</li>'; }
+
+    var tabs = JOBS.map(function(j,i){
+      return '<button type="button" role="tab" class="variante'+(i===0?' is-active':'')+'"'
+        + ' data-var="'+j.key+'" aria-selected="'+(i===0)+'"><i aria-hidden="true"></i><span>'
+        + esc(j.kurz)+'<small>'+esc(j.tabHinweis)+'</small></span></button>';
     }).join("");
+
+    var bloecke = JOBS.map(function(j,i){
+      return '<div class="job__var'+(i===0?' is-active':'')+'" data-var="'+j.key+'">'
+        + '<h4>Deine Aufgaben</h4><ul>'+j.aufgaben.map(li).join("")+'</ul>'
+        + '<h4>Das setzen wir voraus</h4><ul class="job__must">'+j.must.map(li).join("")+'</ul>'
+        + '<h4>Das bringst du mit</h4><ul>'+j.profil.map(li).join("")+'</ul>'
+        + '<h4>Maschinen &amp; Anlagen</h4><ul>'+j.maschinen.map(li).join("")+'</ul>'
+        + '</div>';
+    }).join("");
+
+    grid.innerHTML = '<article class="job job--solo reveal">'
+      + '<div class="job__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+JOBS[0].icon+'</svg></div>'
+      + '<h3>CNC-Einrichter (m/w/d)</h3>'
+      + '<div class="job__meta">'+JOBS[0].tags.map(function(t){ return '<span class="tag">'+esc(t)+'</span>'; }).join("")+'</div>'
+      + '<p class="job__intro">Die Stelle gibt es in zwei Fertigungsarten. Wähle aus, welche dich interessiert – Aufgaben, Voraussetzungen und Maschinen wechseln entsprechend.</p>'
+      + '<div class="varianten" role="tablist" aria-label="Fertigungsart">'+tabs+'</div>'
+      + '<div class="job__wechsel" id="jobWechsel">'+bloecke+'</div>'
+      + '<h4>Das bieten wir dir</h4><ul>'+RAHMEN.map(li).join("")+'</ul>'
+      + '<div class="job__foot"><button class="btn btn--primary" id="jobApply" data-apply="'+JOBS[0].key+'">Jetzt bewerben</button></div>'
+      + '</article>';
+
+    document.querySelectorAll(".variante").forEach(function(b){
+      b.addEventListener("click", function(){ zeigeVariante(b.getAttribute("data-var")); });
+    });
+
+    /* Mindesthoehe aus der hoeheren Variante, damit beim Umschalten nichts
+       springt und der Button nicht wandert. Nach dem Laden der Schriften
+       und bei Breitenaenderung neu bestimmt. */
+    var wechsel = document.getElementById("jobWechsel");
+    function messen(){
+      wechsel.style.minHeight = "0px";
+      var hoch = 0;
+      wechsel.querySelectorAll(".job__var").forEach(function(v){
+        var war = v.style.display;
+        v.style.display = "flow-root";
+        hoch = Math.max(hoch, v.getBoundingClientRect().height);
+        v.style.display = war;
+      });
+      wechsel.style.minHeight = Math.ceil(hoch) + "px";
+    }
+    messen();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(messen);
+    var t; addEventListener("resize", function(){ clearTimeout(t); t = setTimeout(messen, 150); });
   })();
 
   /* ---------- JobPosting Structured Data aus derselben Config ---------- */
@@ -1101,6 +1185,7 @@ footer{padding:52px 0 36px;background:var(--brand-900);color:#d7d9dd}
     var radio = form.querySelector('input[name="stelle"][data-key="'+key+'"]'); if (!radio) return false;
     radio.checked = true;
     radio.closest(".choice-grid").querySelectorAll(".choice").forEach(function(c){ c.classList.toggle("is-selected", c.querySelector("input").checked); });
+    zeigeVariante(key);
     stepStelle.hidden = true; stepStelle.classList.remove("is-active");
     rebuildSteps();
     current = 1; render();
