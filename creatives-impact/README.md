@@ -29,11 +29,19 @@ eingesetzt.
 
 ## Die drei Konzepte
 
-| Datei | Aussage | Layout |
+| Datei | Grund | Layout |
 |---|---|---|
-| `impact-01-statement-*` | „Wer rüstet, entscheidet." | Vollbild-Foto, große Aussage unten, Spec-Zeile |
-| `impact-02-praezision-*` | „Präzision ist kein Zufall." | senkrechter Schnitt, Foto als Spalte, Text als Datenblatt |
-| `impact-03-zahlen-*` | 13. Gehalt / 30 Tage / 5 Gleitzeittage | Kennzahlen-Tabelle, Foto nur als schmales Band |
+| `impact-01-ueberstunden-*` | „Überstunden? Ausbezahlt. Jeden Monat." | Vollbild-Foto, große Aussage unten, Spec-Zeile |
+| `impact-02-samstag-*` | „Samstag ist freiwillig." (30 % Zuschlag, keine Nachtschicht) | senkrechter Schnitt, Foto als Spalte, Text als Datenblatt |
+| `impact-03-gruende-*` | „Warum wechseln?" – 13. / 0 Nachtschichten / 30 % / 120 € | Kennzahlen-Tabelle, Foto nur als schmales Band |
+
+**Jede Headline nennt einen konkreten Grund zu wechseln, keinen Firmenslogan.**
+Bewusst gewählt sind die Punkte aus der Stellenanzeige, die sich vom
+Branchenüblichen abheben: dass Überstunden monatlich ausbezahlt statt
+abgefeiert werden, dass Samstagsarbeit freiwillig ist, und dass es keine
+Nachtschicht gibt. 13. Gehalt, 30 Tage Urlaub und Gleitzeittage sind in der
+Branche Standard und taugen allein nicht als Wechselgrund – sie stehen
+deshalb nur noch in der zweiten Reihe.
 
 Je Stelle 15 Dateien: 3 Konzepte × 5 Platzierungsformate.
 **45 Creatives gesamt**, Ordner wie beim anderen Satz
