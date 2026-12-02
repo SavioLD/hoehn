@@ -267,8 +267,9 @@ dem Bildschirm **exakt identisch** – auch bei 320 px Displaybreite.
 Es gibt **zwei Creative-Sätze** zum Gegentesten:
 
 * `creatives/` – der ruhige Satz, reines Logo-CI (Navy/Grau).
-* `creatives-impact/` – die auffällige Variante mit Signalgelb-Akzent und
-  Plakat-Layouts. Details in `creatives-impact/README.md`.
+* `creatives-impact/` – die auffällige Variante: editorial, sehr große
+  Typografie, kinematisch abgestimmte Fotos. Details in
+  `creatives-impact/README.md`.
 
 Im Ordner `creatives/` liegen 45 Meta-Ad-Creatives – ein vollständiger Satz je
 Stelle (`serienfertigung/`, `einzelteilfertigung/`, `beide-stellen/`), je 3

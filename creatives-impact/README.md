@@ -1,56 +1,59 @@
-# Creatives „Impact" – auffällige Variante
+# Creatives „Impact" – die auffällige Variante
 
-Zweiter, bewusst lauterer Satz neben `../creatives/`. Gleiche Stellen, gleiche
-Formate, komplett andere Bildsprache: flächige Plakat-Layouts statt „Foto mit
-dunklem Verlauf", dazu ein Signalfarb-Akzent für den Scroll-Stopp.
+Zweiter Satz neben `../creatives/`. Gleiche Stellen, gleiche Formate, andere
+Bildsprache: editorial statt Standard-Stellenanzeige.
 
-Gedacht zum **Gegentesten**: `creatives/` ist die ruhige, `creatives-impact/`
-die laute Variante. Beide gegeneinander laufen lassen und nach Kosten pro
+Gedacht zum **Gegentesten**: `creatives/` ist der zurückhaltende, dieser hier
+der markantere Satz. Beide gegeneinander laufen lassen und nach Kosten pro
 qualifizierter Bewerbung entscheiden.
 
-## Farbe
+## Woher die Wirkung kommt
 
-| | |
-|---|---|
-| Navy `#07416b` / `#0b1720` | aus dem Logo, bleibt die Basis |
-| **Signalgelb `#ffc400`** | **neu** – Akzent für Zahl, Band, Flächen und Button |
+Nicht aus Farbe – aus **Schriftgröße, Kontrast und Weißraum**:
 
-Navy plus Warngelb ist die klassische Industriepalette: maximaler Kontrast im
-Feed, ohne dass es nach Consumer-Werbung aussieht. Das Gelb steckt **nicht**
-im Logo – es ist eine bewusste Erweiterung. Umstellen ist eine Zeile im
-Generator (`AKZENT`), zum Beispiel auf das Hellblau `#9ecbe8` des ruhigen
-Satzes.
+* Headline deutlich größer als üblich, eng gesetzt, Zeilenabstand unter 1.
+* Daneben sehr kleine, weit laufende Versalien als Label. Der Größensprung
+  zwischen beiden erzeugt den Blickfang.
+* Haarlinien statt Farbflächen, großzügige Ränder.
+* Foto kinematisch abgestimmt: leicht entsättigt, kühle Tiefen, Vignette –
+  statt eines flachen Farbschleiers.
+* Fakten als präzise Spec-Zeile, nicht als Preisschild.
 
-Das Logo selbst bleibt unverändert und wird in allen Layouts in der weißen
-Originalversion eingesetzt.
+**Palette:** Anthrazit `#080d13` / `#0e1620`, Weiß, Stahlgrau `#9fb6c9` für
+Labels. Das Logo-Navy `#07416b` steckt nur noch im Bildgrading. Kein
+Signalton – eine frühere Fassung mit Signalgelb wirkte wie ein
+Discounter-Prospekt und wurde verworfen.
+
+Das Logo bleibt unverändert und wird überall in der weißen Originalversion
+eingesetzt.
 
 ## Die drei Konzepte
 
-| Datei | Konzept | Layout |
+| Datei | Aussage | Layout |
 |---|---|---|
-| `impact-01-zahl-*` | „13. Gehalt." – die Zahl als Blickfang | Navy-Fläche, riesige gelbe Zahl, Fotostreifen unten |
-| `impact-02-drehauf-*` | „Dreh auf." – Handwerksstolz, Wortspiel aufs Drehen | Foto mit gelbem Diagonalband |
-| `impact-03-koennen-*` | „Kein Lebenslauf. Nur Können." – Hürde weg | harter Split, gelbe Fläche mit Navy-Typo |
+| `impact-01-statement-*` | „Wer rüstet, entscheidet." | Vollbild-Foto, große Aussage unten, Spec-Zeile |
+| `impact-02-praezision-*` | „Präzision ist kein Zufall." | senkrechter Schnitt, Foto als Spalte, Text als Datenblatt |
+| `impact-03-zahlen-*` | 13. Gehalt / 30 Tage / 5 Gleitzeittage | Kennzahlen-Tabelle, Foto nur als schmales Band |
 
 Je Stelle 15 Dateien: 3 Konzepte × 5 Platzierungsformate.
-**45 Creatives gesamt**, Ordner wie beim ruhigen Satz
+**45 Creatives gesamt**, Ordner wie beim anderen Satz
 (`serienfertigung/`, `einzelteilfertigung/`, `beide-stellen/`).
 
 Formate und Platzierungszuordnung: identisch zu `../creatives/README.md`
-(`-4x5`, `-1x1`, `-9x16`, `-191x1`, `-3x4`). Auch hier gilt: im Ads Manager je
+(`-4x5`, `-1x1`, `-9x16`, `-191x1`, `-3x4`). Auch hier im Ads Manager je
 Platzierung die passende Datei hochladen, sonst schneidet Meta selbst zu.
 
 ## Automatisch geprüft beim Rendern
 
 Der Generator bricht ab, wenn eine dieser Regeln verletzt wird:
 
-* Logo, Eyebrow, Headline, Subline, Jobzeile und Button liegen vollständig im Bild.
-* Kein Text läuft über seine Box hinaus; zu breite Headlines werden automatisch verkleinert.
+* Alle Elemente liegen vollständig im Bild, kein Text läuft über seine Box hinaus.
+* Zu breite Headlines werden automatisch verkleinert.
 * Das Logo-Seitenverhältnis weicht um höchstens 1 % ab.
-* Logo und Eyebrow haben mindestens 16 px Abstand.
-* Im 9:16 liegt **jedes** Element in der Story-Sicherheitszone (oben 250 px, unten 336 px gehören der Meta-Oberfläche).
+* Logo und Label haben mindestens 16 px Abstand.
+* Im 9:16 liegt jedes Element in der Story-Sicherheitszone (oben 250 px, unten 336 px).
 
-Alle 45 Creatives sind in allen fünf Punkten grün.
+Alle 45 Creatives sind in allen Punkten grün.
 
 ## Werbetexte
 
